@@ -1,6 +1,6 @@
 cask "labelapp" do
-  version "0.3.0"
-  sha256 "81dc89705b594e45f80cd1d348b3c44d4a9c5ad79f98c266e1effbaace55ff2d"
+  version "0.4.0"
+  sha256 "55f6a8daf36d703635391493396c108a753b0faad40d16b19f6141d704dbbb6b"
 
   url "https://github.com/flaticols/labelapp/releases/download/v#{version}/LabelApp-#{version}.dmg"
   name "LabelApp"
