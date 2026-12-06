@@ -1,6 +1,6 @@
 cask "labelapp" do
-  version "0.2.0"
-  sha256 "67249aaeea16dec797a188a9820fde7e751ea81ef8cb60a6126661a283d7fdae"
+  version "0.3.0"
+  sha256 "81dc89705b594e45f80cd1d348b3c44d4a9c5ad79f98c266e1effbaace55ff2d"
 
   url "https://github.com/flaticols/labelapp/releases/download/v#{version}/LabelApp-#{version}.dmg"
   name "LabelApp"
@@ -10,6 +10,7 @@ cask "labelapp" do
   depends_on macos: :ventura
 
   app "LabelApp.app"
+  binary "#{appdir}/LabelApp.app/Contents/MacOS/labelapp"
 
   zap trash: [
     "~/Library/Application Support/dev.labelapp.labelapp",
